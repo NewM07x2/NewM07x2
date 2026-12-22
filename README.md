@@ -11,6 +11,7 @@
 <div align="left">
 
 ### 🎨 Web / Frontend / Frameworks
+
 <p style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: start;">
     <img src="./icon_svg/javascript.svg" alt="JavaScript" width="40" height="40" />
     <img src="./icon_svg/typescript.svg" alt="TypeScript" width="40" height="40" />
@@ -29,6 +30,7 @@
 </p>
 
 ### ⚙️ Backend / APIs / Frameworks
+
 <p>
     <img src="./icon_svg/python.svg" alt="Python" width="40" height="40" />
     <img src="./icon_svg/fastapi.svg" alt="FastAPI" width="40" height="40" />
@@ -42,6 +44,7 @@
 </p>
 
 ### 🗄️ Database / ORM / Storage
+
 <p>
     <img src="./icon_svg/postgresql.svg" alt="Postgres" width="40" height="40" />
     <img src="./icon_svg/mysql.svg" alt="MySQL" width="40" height="40" />
@@ -68,6 +71,7 @@
     <img src="./icon_svg/jenkins.svg" alt="Jenkins" width="40" height="40"  />
     <img src="./icon_svg/github-142.svg" alt="GitHub" width="40" height="40"  />
     <img src="./icon_svg/gitlab.svg" alt="GitLab" width="40" height="40"  />
+    <img src="./icon_svg/terraform.svg" alt="Terraform" width="40" height="40"  />
 </p>
 
 ### 📖 Development Tools
